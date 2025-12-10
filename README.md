@@ -28,7 +28,7 @@
 | **piscine-go** | Go exercises & mini-projects | Go | - | - |
 
 ### 📊 GitHub Stats
-![Yassine's GitHub stats](https://github-readme-stats.vercel.app/api?username=abdlekhaliklaidi&show_icons=true&theme=tokyonight&hide_border=true)
+![Abdelkhalik's GitHub stats](https://github-readme-stats.vercel.app/api?username=abdlekhaliklaidi&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=abdlekhaliklaidi&layout=compact&theme=tokyonight&hide_border=true)
 
 ### 🚀 What I'm Working On Now
